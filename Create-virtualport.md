@@ -44,4 +44,3 @@ echo "{"xAccel":-0.146,"yAccel":-0.127,"zAccel":0.98,"array_calib_min":[219,169,
 - Step 3) Now we can run our code which is connected to /dev/pts/3
 
 ![valuesJson](/home/v/Documents/velocirUABptor/valuesJson.png)
-file:///home/v/Pictures/valuesRead.png
